@@ -1,0 +1,49 @@
+{
+  "collected_at_utc": "2026-12-21T00:57:01Z",
+  "npm": {
+    "claude_code": {
+      "package": "@anthropic-ai/claude-code",
+      "last-week": 15149181,
+      "last-month": 58298809,
+      "latest_version": "2.1.353"
+    },
+    "codex_cli": {
+      "package": "@openai/codex",
+      "last-week": 31674946,
+      "last-month": 125481709,
+      "latest_version": "0.179.0"
+    },
+    "gemini_cli": {
+      "package": "@google/gemini-cli",
+      "last-week": 614803,
+      "last-month": 2459616,
+      "latest_version": "0.74.1"
+    },
+    "deepseek_harness": {
+      "package": "@deepseek-ai/dsh",
+      "last-week": 877503,
+      "last-month": 3156287,
+      "latest_version": "0.3.0-rc.4"
+    },
+    "qwen_code": {
+      "package": "@qwen-code/qwen-code",
+      "last-week": 350927,
+      "last-month": 1180552,
+      "latest_version": "0.30.9"
+    },
+    "kimi_code": {
+      "package": "@moonshot-ai/kimi-code",
+      "last-week": 211304,
+      "last-month": 1245204,
+      "latest_version": "2.10.1"
+    }
+  },
+  "pypi": {
+    "mistral_vibe": {
+      "package": "mistral-vibe",
+      "last-week": 240522,
+      "last-month": 984213,
+      "latest_version": "3.2.7"
+    }
+  }
+}
